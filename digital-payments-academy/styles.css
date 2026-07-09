@@ -1,0 +1,476 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:#0f172a;
+    color:white;
+
+    padding:20px 40px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+/* LAYOUT */
+
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    background:#0f172a;
+    padding:30px;
+}
+
+.sidebar h3{
+    color:white;
+    margin-bottom:25px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+    padding:10px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#1e293b;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+    flex:1;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:100px 30px;
+}
+
+.hero h2{
+    font-size:56px;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* SEARCH */
+
+.search-box{
+    width:450px;
+    max-width:90%;
+    padding:15px;
+    margin-top:30px;
+
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+/* GRID */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+    padding:40px;
+}
+
+/* CARDS */
+
+.card{
+    background:white;
+    padding:25px;
+
+    border-radius:14px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin-bottom:15px;
+}
+
+/* BUTTONS */
+
+.card a,
+.btn{
+    display:inline-block;
+
+    padding:10px 16px;
+
+    background:#2563eb;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:.3s;
+}
+
+.card a:hover,
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* PRE */
+
+pre{
+    background:white;
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+    max-width:600px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+/* DARK MODE */
+
+#themeBtn{
+    position:fixed;
+
+    bottom:20px;
+    right:20px;
+
+    background:#2563eb;
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+/* DARK BODY */
+
+.dark-mode{
+    background:#0f172a;
+    color:white;
+}
+
+.dark-mode .hero h2{
+    color:white;
+}
+
+.dark-mode .sidebar{
+    background:#020617;
+}
+
+.dark-mode .card{
+    background:#1e293b;
+    color:white;
+}
+
+.dark-mode .search-box{
+    background:#1e293b;
+    color:white;
+    border-color:#334155;
+}
+
+.dark-mode pre{
+    background:#1e293b;
+    color:white;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .layout{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .hero{
+        padding:60px 20px;
+    }
+
+    .hero h2{
+        font-size:36px;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+}
+.expiry-container{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.expiry-container span{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.expiry-input{
+    width:90px;
+    height:55px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-size:18px;
+}
+
+.expiry-input:focus{
+    border-color:#2563eb;
+    outline:none;
+}
+.credit-card{
+
+    background:linear-gradient(
+    135deg,
+    #1e3a8a,
+    #2563eb
+    );
+
+    color:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.visa-logo{
+
+    text-align:right;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.card-number{
+
+    margin-top:40px;
+
+    font-size:24px;
+
+    letter-spacing:3px;
+
+}
+
+.card-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:30px;
+/* PAGE CONTAINER */
+
+.page-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ARTICLE CONTENT */
+
+.article{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+}
+
+.article p{
+    margin-bottom:20px;
+}
+
+/* BETTER LISTS */
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* SMOOTH SCROLL */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* SELECTION */
+
+::selection{
+    background:#2563eb;
+    color:white;
+}
+
+/* NICE SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e2e8f0;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/* HERO IMPROVEMENT */
+
+.hero{
+    background:white;
+    margin:20px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+/* DARK MODE HERO */
+
+.dark-mode .hero{
+    background:#1e293b;
+}
+
+/* DARK FOOTER */
+
+.dark-mode footer{
+    background:#020617;
+}
+#searchResults{
+    max-width:700px;
+    margin:20px auto;
+}
+
+.search-result{
+    background:white;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.search-result a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}#searchResults{
+    max-width:700px;
+    margin:20px auto;
+}
+
+.search-result{
+    background:white;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.search-result a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+    display:block;
+}
+
+.search-result a:hover{
+    text-decoration:underline;
+}
